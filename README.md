@@ -192,3 +192,10 @@ Full log view > Windowed Mode - Move the view to new window \
 ![lognote_split_file](https://user-images.githubusercontent.com/75207513/202910739-e915688d-bf32-4daa-adef-bf2b537b70bc.png) \
 Each time 100000 lines are saved, it is changed to a new file
 
+<br/>
+
+# Contributing
+
+Contributions are welcome, especially small bug fixes and focused improvements.
+
+Please keep in mind that this is a solo-maintained hobby project. **Pull Requests that appear to be generated primarily by AI are not accepted**, as they create significant code review overhead and make long-term maintenance difficult. If you'd like to propose a major change or report a bug, please open an issue first to discuss it. See [CONTRIBUTING.md](CONTRIBUTING.md) for more details.
