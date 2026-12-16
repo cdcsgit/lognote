@@ -464,19 +464,19 @@ class ColorManager private constructor(){
         fun getAppData() {
             val colorList = if (mType == TableColorType.FULL_LOG_TABLE) {
                 if (mAppDataManager == null) {
-                    Utils.printlnLog("TEST TEST 1 $mAppDataManager")
+                    Utils.printlnLog("AppDataManager is $mAppDataManager")
                 }
 
                 if (mAppDataManager.mAppData == null) {
-                    Utils.printlnLog("TEST TEST 2 ${mAppDataManager.mAppData}")
+                    Utils.printlnLog("AppDataManager.mAppData is ${mAppDataManager.mAppData}")
                 }
 
                 if (mAppDataManager.mAppData.color == null) {
-                    Utils.printlnLog("TEST TEST 3 ${mAppDataManager.mAppData.color}")
+                    Utils.printlnLog("AppDataManager.mAppData.color is ${mAppDataManager.mAppData.color}")
                 }
 
                 if (mAppDataManager.mAppData.color.colorFullView == null) {
-                    Utils.printlnLog("TEST TEST 4 ${mAppDataManager.mAppData.color.colorFullView}")
+                    Utils.printlnLog("AppDataManager.mAppData.color.colorFullView is ${mAppDataManager.mAppData.color.colorFullView}")
                 }
 
                 mAppDataManager.mAppData.color.colorFullView

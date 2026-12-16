@@ -399,7 +399,6 @@ class FilterComboBox(mode: Mode, useColorTag: Boolean) : JComboBox<String>() {
             var includeStr = patterns.first.joinToString("<br>")
             var excludeStr = patterns.second.joinToString("<br>")
 
-            Utils.printlnLog("TEST TEST updateTooltip $includeStr, $excludeStr")
             var tooltip = "<html><b>$toolTipText</b><br><br>"
             if (includeStr.isNotEmpty()) {
                 includeStr = includeStr.replace("&#09", "&amp;#09")

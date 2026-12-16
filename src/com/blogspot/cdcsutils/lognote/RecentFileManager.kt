@@ -50,13 +50,13 @@ class RecentFileManager private constructor() {
                     break
                 }
                 recentItem.mShowLog = fileItem.showLog
-                for (idx in 0 until AppConstants.MAX_TOKEN_COUNT) {
-                    val key = "${formatName}_${tokens[idx].mToken}"
-                    if (tokens[idx].mToken.isEmpty()) {
-                        recentItem.mTokenFilter[idx] = ""
+                for (tokIdx in 0 until AppConstants.MAX_TOKEN_COUNT) {
+                    val key = "${formatName}_${tokens[tokIdx].mToken}"
+                    if (tokens[tokIdx].mToken.isEmpty()) {
+                        recentItem.mTokenFilter[tokIdx] = ""
                     }
                     else {
-                        recentItem.mTokenFilter[idx] = fileItem.tokenFilterMap[key] ?: ""
+                        recentItem.mTokenFilter[tokIdx] = fileItem.tokenFilterMap[key] ?: ""
                     }
                 }
                 recentItem.mBoldLog = fileItem.boldLog
@@ -64,13 +64,13 @@ class RecentFileManager private constructor() {
                 recentItem.mBookmarks = fileItem.bookmarks
 
                 recentItem.mShowLogCheck = fileItem.showLogCheck
-                for (idx in 0 until AppConstants.MAX_TOKEN_COUNT) {
-                    val key = "${formatName}_${tokens[idx].mToken}"
-                    if (tokens[idx].mToken.isEmpty()) {
-                        recentItem.mTokenCheck[idx] = false
+                for (tokIdx in 0 until AppConstants.MAX_TOKEN_COUNT) {
+                    val key = "${formatName}_${tokens[tokIdx].mToken}"
+                    if (tokens[tokIdx].mToken.isEmpty()) {
+                        recentItem.mTokenCheck[tokIdx] = false
                     }
                     else {
-                        recentItem.mTokenCheck[idx] = fileItem.tokenCheckMap[key] ?: false
+                        recentItem.mTokenCheck[tokIdx] = fileItem.tokenCheckMap[key] ?: false
                     }
                 }
                 recentItem.mBoldLogCheck = fileItem.boldLogCheck
@@ -98,7 +98,7 @@ class RecentFileManager private constructor() {
                 val tokenFilterMap= mutableMapOf<String, String>()
                 val tokenCheckMap= mutableMapOf<String, Boolean>()
                 for (tokIdx in 0 until AppConstants.MAX_TOKEN_COUNT) {
-                    if (tokens[idx].mToken.isNotEmpty()) {
+                    if (tokens[tokIdx].mToken.isNotEmpty()) {
                         val key = "${formatName}_${tokens[tokIdx].mToken}"
                         tokenFilterMap[key] = item.mTokenFilter[tokIdx]
                         tokenCheckMap[key] = item.mTokenCheck[tokIdx]

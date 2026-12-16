@@ -345,7 +345,6 @@ class AppDataManager private constructor() {
 
         private val mInstance: AppDataManager = AppDataManager()
         fun getInstance(caller: String): AppDataManager {
-            Utils.printlnLog("TEST TEST AppDataManager.getInstance(), caller: $caller")
             return mInstance
         }
 
